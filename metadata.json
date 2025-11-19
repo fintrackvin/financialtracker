@@ -1,0 +1,5 @@
+{
+  "name": "Personal Financial Tracker",
+  "description": "Track expenses, manage bills, and forecast your budget.",
+  "requestFramePermissions": []
+}
